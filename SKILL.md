@@ -3,8 +3,8 @@ name: tiered-ranking-system
 description: Create structured ranking systems with tiers, explanations, and arguable placements that spark debate and reveal values
 license: MIT
 metadata:
+  version: 1.0.5187
   author: Seth Black
-  version: 1.0.5186
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - ranking
